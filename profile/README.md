@@ -10,8 +10,8 @@ with an exit any time.
 - **LogicTie** — school management, live in schools.
 
 ### TrioRockets Labs
-Free and open-source tools for data people, private by design.
-- **TrioLens** — Open any data file. See everything. Nothing leaves your browser. *(coming soon)*
+free tools and open-source projects for data people, private by design.
+- **TrioLens (free)** — Open any data file. See everything. Nothing leaves your browser. (coming soon)
 
 ### Work with us
 Moving off an expensive BI stack, fixing messy pipelines, or tired of hiring for data roles?
